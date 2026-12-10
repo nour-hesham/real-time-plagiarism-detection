@@ -1,0 +1,316 @@
+{
+  "total_streamed_files": 20,
+  "plagiarism_alert_count": 11,
+  "no_alert_count": 9,
+  "all_files_are_plagiarism_alert": false,
+  "average_best_approx_similarity": 0.6909,
+  "average_best_exact_jaccard_similarity": 0.7053,
+  "files": [
+    {
+      "stream_file": "stream_08.txt",
+      "status": "NO_ALERT",
+      "token_count": 230,
+      "stream_shingle_count": 228,
+      "known_shingle_count": 2,
+      "matched_lsh_buckets": 0,
+      "candidates_count": 0,
+      "matches_above_threshold": 0,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_07.txt",
+      "status": "NO_ALERT",
+      "token_count": 235,
+      "stream_shingle_count": null,
+      "known_shingle_count": 0,
+      "matched_lsh_buckets": null,
+      "candidates_count": 0,
+      "matches_above_threshold": null,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_04.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 186,
+      "stream_shingle_count": 184,
+      "known_shingle_count": 181,
+      "matched_lsh_buckets": 27,
+      "candidates_count": 2,
+      "matches_above_threshold": 2,
+      "best_match": {
+        "doc_id": "business_505",
+        "category": "business",
+        "filename": "505.txt",
+        "approx_similarity": 0.65,
+        "exact_jaccard_similarity": 0.599
+      },
+      "reason": "Flagged because it matched 27 LSH buckets, produced 2 candidate document(s), and the best match was business_505 with approx_similarity=0.65 and exact_jaccard_similarity=0.599."
+    },
+    {
+      "stream_file": "stream_14.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 191,
+      "stream_shingle_count": 188,
+      "known_shingle_count": 188,
+      "matched_lsh_buckets": 50,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "sport_035",
+        "category": "sport",
+        "filename": "035.txt",
+        "approx_similarity": 1.0,
+        "exact_jaccard_similarity": 1.0
+      },
+      "reason": "Flagged because it matched 50 LSH buckets, produced 1 candidate document(s), and the best match was sport_035 with approx_similarity=1.0 and exact_jaccard_similarity=1.0."
+    },
+    {
+      "stream_file": "stream_01.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 181,
+      "stream_shingle_count": 178,
+      "known_shingle_count": 178,
+      "matched_lsh_buckets": 50,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "business_013",
+        "category": "business",
+        "filename": "013.txt",
+        "approx_similarity": 1.0,
+        "exact_jaccard_similarity": 1.0
+      },
+      "reason": "Flagged because it matched 50 LSH buckets, produced 1 candidate document(s), and the best match was business_013 with approx_similarity=1.0 and exact_jaccard_similarity=1.0."
+    },
+    {
+      "stream_file": "stream_06.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 166,
+      "stream_shingle_count": 161,
+      "known_shingle_count": 161,
+      "matched_lsh_buckets": 50,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "entertainment_015",
+        "category": "entertainment",
+        "filename": "015.txt",
+        "approx_similarity": 1.0,
+        "exact_jaccard_similarity": 1.0
+      },
+      "reason": "Flagged because it matched 50 LSH buckets, produced 1 candidate document(s), and the best match was entertainment_015 with approx_similarity=1.0 and exact_jaccard_similarity=1.0."
+    },
+    {
+      "stream_file": "stream_10.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 149,
+      "stream_shingle_count": 147,
+      "known_shingle_count": 147,
+      "matched_lsh_buckets": 50,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "politics_024",
+        "category": "politics",
+        "filename": "024.txt",
+        "approx_similarity": 1.0,
+        "exact_jaccard_similarity": 1.0
+      },
+      "reason": "Flagged because it matched 50 LSH buckets, produced 1 candidate document(s), and the best match was politics_024 with approx_similarity=1.0 and exact_jaccard_similarity=1.0."
+    },
+    {
+      "stream_file": "stream_03.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 94,
+      "stream_shingle_count": 91,
+      "known_shingle_count": 87,
+      "matched_lsh_buckets": 21,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "business_170",
+        "category": "business",
+        "filename": "170.txt",
+        "approx_similarity": 0.62,
+        "exact_jaccard_similarity": 0.725
+      },
+      "reason": "Flagged because it matched 21 LSH buckets, produced 1 candidate document(s), and the best match was business_170 with approx_similarity=0.62 and exact_jaccard_similarity=0.725."
+    },
+    {
+      "stream_file": "stream_02.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 103,
+      "stream_shingle_count": 101,
+      "known_shingle_count": 91,
+      "matched_lsh_buckets": 14,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "business_054",
+        "category": "business",
+        "filename": "054.txt",
+        "approx_similarity": 0.56,
+        "exact_jaccard_similarity": 0.6276
+      },
+      "reason": "Flagged because it matched 14 LSH buckets, produced 1 candidate document(s), and the best match was business_054 with approx_similarity=0.56 and exact_jaccard_similarity=0.6276."
+    },
+    {
+      "stream_file": "stream_12.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 81,
+      "stream_shingle_count": 79,
+      "known_shingle_count": 78,
+      "matched_lsh_buckets": 5,
+      "candidates_count": 2,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "politics_100",
+        "category": "politics",
+        "filename": "100.txt",
+        "approx_similarity": 0.29,
+        "exact_jaccard_similarity": 0.2422
+      },
+      "reason": "Flagged because it matched 5 LSH buckets, produced 2 candidate document(s), and the best match was politics_100 with approx_similarity=0.29 and exact_jaccard_similarity=0.2422."
+    },
+    {
+      "stream_file": "stream_19.txt",
+      "status": "NO_ALERT",
+      "token_count": 90,
+      "stream_shingle_count": 88,
+      "known_shingle_count": 82,
+      "matched_lsh_buckets": 0,
+      "candidates_count": 0,
+      "matches_above_threshold": 0,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_17.txt",
+      "status": "NO_ALERT",
+      "token_count": 78,
+      "stream_shingle_count": 76,
+      "known_shingle_count": 76,
+      "matched_lsh_buckets": 0,
+      "candidates_count": 0,
+      "matches_above_threshold": 0,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_05.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 80,
+      "stream_shingle_count": 78,
+      "known_shingle_count": 75,
+      "matched_lsh_buckets": 32,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "business_510",
+        "category": "business",
+        "filename": "510.txt",
+        "approx_similarity": 0.78,
+        "exact_jaccard_similarity": 0.7653
+      },
+      "reason": "Flagged because it matched 32 LSH buckets, produced 1 candidate document(s), and the best match was business_510 with approx_similarity=0.78 and exact_jaccard_similarity=0.7653."
+    },
+    {
+      "stream_file": "stream_16.txt",
+      "status": "NO_ALERT",
+      "token_count": 71,
+      "stream_shingle_count": null,
+      "known_shingle_count": 0,
+      "matched_lsh_buckets": null,
+      "candidates_count": 0,
+      "matches_above_threshold": null,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_09.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 61,
+      "stream_shingle_count": 58,
+      "known_shingle_count": 58,
+      "matched_lsh_buckets": 11,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "entertainment_150",
+        "category": "entertainment",
+        "filename": "150.txt",
+        "approx_similarity": 0.44,
+        "exact_jaccard_similarity": 0.5321
+      },
+      "reason": "Flagged because it matched 11 LSH buckets, produced 1 candidate document(s), and the best match was entertainment_150 with approx_similarity=0.44 and exact_jaccard_similarity=0.5321."
+    },
+    {
+      "stream_file": "stream_20.txt",
+      "status": "PLAGIARISM_ALERT",
+      "token_count": 40,
+      "stream_shingle_count": 38,
+      "known_shingle_count": 38,
+      "matched_lsh_buckets": 3,
+      "candidates_count": 1,
+      "matches_above_threshold": 1,
+      "best_match": {
+        "doc_id": "entertainment_114",
+        "category": "entertainment",
+        "filename": "114.txt",
+        "approx_similarity": 0.26,
+        "exact_jaccard_similarity": 0.2676
+      },
+      "reason": "Flagged because it matched 3 LSH buckets, produced 1 candidate document(s), and the best match was entertainment_114 with approx_similarity=0.26 and exact_jaccard_similarity=0.2676."
+    },
+    {
+      "stream_file": "stream_13.txt",
+      "status": "NO_ALERT",
+      "token_count": 26,
+      "stream_shingle_count": null,
+      "known_shingle_count": 0,
+      "matched_lsh_buckets": null,
+      "candidates_count": 0,
+      "matches_above_threshold": null,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_11.txt",
+      "status": "NO_ALERT",
+      "token_count": 29,
+      "stream_shingle_count": null,
+      "known_shingle_count": 0,
+      "matched_lsh_buckets": null,
+      "candidates_count": 0,
+      "matches_above_threshold": null,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_18.txt",
+      "status": "NO_ALERT",
+      "token_count": 19,
+      "stream_shingle_count": 17,
+      "known_shingle_count": 17,
+      "matched_lsh_buckets": 0,
+      "candidates_count": 0,
+      "matches_above_threshold": 0,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 0 LSH buckets, produced 0 candidate document(s), and no candidate passed the similarity thresholds."
+    },
+    {
+      "stream_file": "stream_15.txt",
+      "status": "NO_ALERT",
+      "token_count": 15,
+      "stream_shingle_count": 13,
+      "known_shingle_count": 11,
+      "matched_lsh_buckets": 1,
+      "candidates_count": 1,
+      "matches_above_threshold": 0,
+      "best_match": null,
+      "reason": "Not flagged because it matched only 1 LSH buckets, produced 1 candidate document(s), and no candidate passed the similarity thresholds."
+    }
+  ]
+}

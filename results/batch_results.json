@@ -1,0 +1,28 @@
+{
+  "provenance": "Saved batch results supplied with the project; not a new execution.",
+  "dataset": "BBC news text collection",
+  "documents": 2225,
+  "category_counts": {
+    "business": 510,
+    "entertainment": 386,
+    "politics": 417,
+    "sport": 511,
+    "tech": 401
+  },
+  "shingle_size": 3,
+  "document_shingle_memberships": 476630,
+  "vocabulary_size": 417332,
+  "minhash_signature_length": 100,
+  "lsh_bands": 50,
+  "rows_per_band": 2,
+  "bucket_document_memberships": 111250,
+  "unique_lsh_buckets": 103123,
+  "buckets_with_multiple_documents": 8062,
+  "raw_candidate_pair_occurrences": 8204,
+  "unique_candidate_pairs": 289,
+  "minimum_approximate_similarity": 0.2,
+  "minimum_exact_jaccard_similarity": 0.15,
+  "batch_threshold_rule": "both",
+  "pairs_passing_both_thresholds": 207,
+  "evaluation_note": "Similarity search counts, not labeled plagiarism accuracy."
+}
