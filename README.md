@@ -70,12 +70,6 @@ While the detector runs, copy complete `.txt` documents into `streaming_input/`.
 
 Batch jobs refuse to overwrite existing output paths. Preserve prior outputs before starting a fresh run. Keep the vocabulary, signatures, local shingle vectors and MongoDB contents from the same batch run. Streaming checkpoints and appended alerts retain state between starts.
 
-## Limitations
-
-- English word overlap does not reliably detect paraphrases or establish plagiarism.
-- No labeled accuracy evaluation or latency benchmark is included. The five-second setting is a processing trigger, not a response-time guarantee.
-- Spark uses `local[2]`; streaming batches are collected and processed on the driver. Large-scale deployment has not been demonstrated.
-
 ## Credits and data
 
 Implemented by **Nour Hesham** as an individual university project.
